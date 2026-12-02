@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "aiimageto3d-mesh-skill",
+  "scenario": "Tabletop Miniature Concept Art to Watertight STL",
+  "tool": "https://aiimageto3d.net/image-to-stl",
+  "methodology": "https://aiimageto3d.net/methodology",
+  "input": {
+    "source": "resin-figurine-orthographic.png",
+    "target": "stl",
+    "targetHeightMm": 75,
+    "minWallMm": 1.4,
+    "baseType": "flat-capped"
+  },
+  "expectedQaOutcome": {
+    "nonManifoldEdges": 0,
+    "slicerReady": [
+      "Bambu Studio",
+      "PrusaSlicer",
+      "Lychee"
+    ],
+    "binaryStl": true
+  }
+}

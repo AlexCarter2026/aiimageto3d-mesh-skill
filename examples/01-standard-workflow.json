@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "aiimageto3d-mesh-skill",
+  "scenario": "E-Commerce Product Photo to Web-Ready PBR GLB",
+  "tool": "https://aiimageto3d.net/image-to-stl",
+  "methodology": "https://aiimageto3d.net/methodology",
+  "input": {
+    "source": "ceramic-mug-front-3q.png",
+    "resolution": "1536x1536",
+    "lighting": "softbox-diffuse",
+    "target": "glb",
+    "maxTriangles": 35000,
+    "textureSize": 2048
+  },
+  "expectedQaOutcome": {
+    "fileSizeMb": "<= 6.5",
+    "manifold": true,
+    "pbrChannels": [
+      "baseColor",
+      "normal",
+      "roughness"
+    ]
+  }
+}

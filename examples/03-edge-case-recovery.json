@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "aiimageto3d-mesh-skill",
+  "scenario": "Recovering Reflective Glass or Glossy Metal Inputs",
+  "tool": "https://aiimageto3d.net/image-to-stl",
+  "methodology": "https://aiimageto3d.net/methodology",
+  "input": {
+    "source": "chrome-headphone-glare.jpg",
+    "preSteps": [
+      "remove-background",
+      "reduce-specular-highlights",
+      "square-pad-15pct"
+    ],
+    "target": "glb"
+  },
+  "expectedQaOutcome": {
+    "artifactReduction": "eliminates concave dents caused by blown specular highlights",
+    "fallback": "re-shoot at 45-degree matte lighting"
+  }
+}
