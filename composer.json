@@ -1,0 +1,20 @@
+{
+  "name": "alexcarter2026/aiimageto3d-mesh-skill",
+  "description": "AIImageTo3D Production Agent Skill — Open-source AI agent skill & engineering specification",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://aiimageto3d.net",
+  "authors": [
+    {
+      "name": "Alex Carter",
+      "homepage": "https://aiimageto3d.net/author/alex-carter"
+    }
+  ],
+  "support": {
+    "docs": "https://alexcarter2026.github.io/aiimageto3d-mesh-skill/",
+    "source": "https://github.com/AlexCarter2026/aiimageto3d-mesh-skill"
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
